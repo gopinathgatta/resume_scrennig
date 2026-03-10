@@ -1,0 +1,30 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Project dependencies
+node_modules/
+dist/
+
+# Large Model Weights
+backend/bert_model/
+backend/pytorch_bilstm_data/
+*.pt
+*.npy
+*.joblib
+
+# User uploads
+backend/uploads/
+uploads/
+
+# OS files
+.DS_Store
+Thumbs.db
